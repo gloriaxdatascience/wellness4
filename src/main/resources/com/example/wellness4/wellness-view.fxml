@@ -17,7 +17,7 @@
       <HBox.margin>
         <Insets top="130.0" />
       </HBox.margin></TextField>
-    <Button onAction="#onHelloButtonClick" prefWidth="150.0" style="-fx-background-color: red; -fx-background-radius: 100;" text="Save your steps goal" textFill="WHITE">
+    <Button onAction="#onHelloButtonClick" prefWidth="150.0" style="-fx-background-color: #b20000; -fx-background-radius: 100;" text="Save your steps goal" textFill="WHITE">
       <HBox.margin>
         <Insets top="130.0" />
       </HBox.margin></Button>
@@ -25,22 +25,22 @@
   <HBox alignment="CENTER" prefHeight="0.0" prefWidth="294.0" spacing="10.0">
     <children>
       <TextField fx:id="inputFieldToday" maxWidth="200" promptText="Enter your steps today: " />
-      <Button onAction="#onSecondButtonClick" prefWidth="150.0" style="-fx-background-color: red; -fx-background-radius: 100;" text="Save today's steps" textFill="WHITE" />
+      <Button onAction="#onSecondButtonClick" prefWidth="150.0" style="-fx-background-color: #b20000; -fx-background-radius: 100;" text="Save today's steps" textFill="WHITE" />
     </children>
   </HBox>
-  <Text fx:id="targetedStepsText" style="-fx-font-size: 16px; -fx-fill: green;" text="Your goal: ">
+  <Text fx:id="targetedStepsText" style="-fx-font-size: 16px; -fx-fill: #005900;" text="Your goal: ">
     <VBox.margin>
       <Insets top="20.0" />
     </VBox.margin></Text>
-  <Text fx:id="achievedStepsText" style="-fx-font-size: 16px; -fx-fill: green;" text="Steps you have achieved already: ">
+  <Text fx:id="achievedStepsText" style="-fx-font-size: 16px; -fx-fill: #005900;" text="Steps you have achieved already: ">
     <VBox.margin>
       <Insets bottom="30.0" />
     </VBox.margin></Text>
-  <Label fx:id="gapStepsLabel" alignment="CENTER" contentDisplay="CENTER" prefHeight="47.0" prefWidth="312.0" style="-fx-font-size: 16px; -fx-border-radius: 100; -fx-font-weight: bold; -fx-border-color: green; -fx-border-width: 3;" text="Steps to complete: " textAlignment="CENTER" textFill="RED" />
-  <Label fx:id="status" style="-fx-font-size: 16px; -fx-font-weight: bold;" text=" " />
+  <Label fx:id="gapStepsLabel" alignment="CENTER" contentDisplay="CENTER" prefHeight="47.0" prefWidth="312.0" style="-fx-font-size: 16px; -fx-border-radius: 100; -fx-font-weight: bold; -fx-border-color: #005900; -fx-border-width: 3;" text="Steps to complete: " textAlignment="CENTER" textFill="#b20000" />
+  <Label fx:id="status" style="-fx-font-size: 18px; -fx-fill: #b20000; -fx-font-weight: bold;" text=" " textFill="#b20000" />
   <HBox prefHeight="0.0" prefWidth="310.0">
     <children>
-      <Button fx:id="historyButton" onAction="#secondScreenButton" style="-fx-background-color: green; -fx-background-radius: 100;" text="History" textFill="WHITE">
+      <Button fx:id="historyButton" onAction="#secondScreenButton" style="-fx-background-color: #005900; -fx-background-radius: 100;" text="History" textFill="WHITE">
         <HBox.margin>
           <Insets top="50.0" />
         </HBox.margin>

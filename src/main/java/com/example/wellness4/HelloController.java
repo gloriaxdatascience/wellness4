@@ -70,13 +70,13 @@ public class HelloController {
             // Check if the user is financially responsible based on budget and expenses
             if (targetedSteps > achievedSteps) {
                 status.setText("Step it up!");// Positive feedback
-                status.setStyle("-fx-text-fill: green; -fx-font-weight: bold;");// Green color for good performance
+                status.setStyle("-fx-text-fill: #b20000; -fx-font-weight: bold;");// Green color for good performance
             } else if(targetedSteps == achievedSteps) {
                 status.setText("You walked your way to victory!");
-                status.setStyle("-fx-text-fill: red; -fx-font-weight: bold;");
+                status.setStyle("-fx-text-fill: #b20000; -fx-font-weight: bold;");
             } else {
                 status.setText("You're a walking miracle! Keep up the great work!");
-                status.setStyle("-fx-text-fill: red; -fx-font-weight: bold;");
+                status.setStyle("-fx-text-fill: #b20000; -fx-font-weight: bold;");
             }
 
             // Update input history after processing the expense input

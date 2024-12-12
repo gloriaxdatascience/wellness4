@@ -12,7 +12,7 @@
     <AnchorPane prefHeight="15.0" prefWidth="380.0" style="-fx-background-image: C:\Users\glori\Documents\资料\DE\Technische Hochschule Aschaffenburg\Foundations of Programming Technologies Computer Labs\2 applications\wellness4\src\main\resources\com\example\wellness4\santa.jpg;">
         <children>
 
-            <Button fx:id="historyButton" onAction="#goBack" style="-fx-background-color: green; -fx-background-radius: 100;" text="Go back" textFill="WHITE" />
+            <Button fx:id="historyButton" onAction="#goBack" style="-fx-background-color: #005900; -fx-background-radius: 100;" text="Go back" textFill="WHITE" />
         </children>
         <VBox.margin>
             <Insets top="-50.0" />
@@ -20,7 +20,7 @@
     </AnchorPane>
 
 
-    <TextArea fx:id="historyArea" editable="false" prefHeight="300.0" prefWidth="300" style="-fx-font-size: 16px; -fx-text-fill: green; -fx-font-weight: bold; -fx-border-width: 3; -fx-border-color: red;" />
+    <TextArea fx:id="historyArea" editable="false" prefHeight="300.0" prefWidth="300" style="-fx-font-size: 16px; -fx-text-fill: #005900; -fx-font-weight: bold; -fx-border-width: 5; -fx-border-color: #b20000;" />
     <ImageView fitHeight="133.0" fitWidth="200.0">
         <image>
             <Image url="@santa.jpg" />
